@@ -1,0 +1,36 @@
+<svg width="720" height="200" viewBox="0 0 720 200" xmlns="http://www.w3.org/2000/svg" aria-label="MailCheck by MagePulse">
+    <defs>
+        <style>
+            @import url('https://fonts.googleapis.com/css2?family=Figtree:wght@400;700&amp;display=swap');
+        </style>
+    </defs>
+
+    <!-- Icon -->
+    <svg x="0" y="20" width="160" height="160" viewBox="0 0 26.458 26.458">
+        <rect width="26.458" height="26.458" rx="2" fill="#f46f25"/>
+        <g fill="#fff">
+            <path d="M11.265 15.11l-2.392-3.38-.94 2.065H4.301v-1.113h2.845L8.73 9.253l2.535 3.821 1.44-1.511 1.69 1.119h1.81v1.113H13.92l-1.042-.566z"/>
+            <path d="M20.716 6.82c-.946-.989-2.255-1.548-3.684-1.566a5.571 5.571 0 00-3.797 1.416 5.252 5.252 0 00-3.672-1.476h-.018a5.224 5.224 0 00-3.708 1.53 5.17 5.17 0 00-1.357 5h1.238l-.072-.191a4.056 4.056 0 013.898-5.166h.012c1.09 0 2.113.422 2.875 1.184l.792.786.649-.649a4.414 4.414 0 013.136-1.256c1.101.012 2.107.44 2.833 1.197a4.01 4.01 0 011.12 2.791 4 4 0 01-1.185 2.857l-6.5 6.803s-.077.03-.1 0l-4.744-5.274-1.768.03 5.684 6.077c.244.232.566.35.88.35.316 0 .644-.118.888-.35l6.505-6.81a5.14 5.14 0 001.536-3.69 5.165 5.165 0 00-1.44-3.594z"/>
+        </g>
+    </svg>
+
+    <!-- Product name -->
+    <text
+        x="192"
+        y="105"
+        font-family="'Figtree', system-ui, sans-serif"
+        font-size="72"
+        font-weight="700"
+        fill="#fafafa"
+    >MailCheck</text>
+
+    <!-- Subtitle -->
+    <text
+        x="192"
+        y="149"
+        font-family="'Figtree', system-ui, sans-serif"
+        font-size="36"
+        font-weight="400"
+        fill="#a1a1a1"
+    >by MagePulse</text>
+</svg>

@@ -1,3 +1,7 @@
+<p align="center">
+	<img src="../images/logo.svg" alt="MagePulse" width="320" />
+</p>
+
 # MagePulse
 
 MagePulse provides monitoring and operational tooling for Magento 2 stores, focused on giving merchants and technical teams clearer visibility into platform health, activity, and risk.
@@ -22,8 +26,10 @@ The modules below are currently published via Packagist.
 
 ## Platforms
 
-- [MagePulse](https://magepulse.com)
-- [DNSPulse](https://dnspulse.magepulse.com)
-- [MailCheck](https://mailcheck.magepulse.com)
+| Service | Overview | Link |
+|---|---|---|
+| <img src="../images/logo.svg" alt="MagePulse" height="36" /><br/>MagePulse | Magento 2 monitoring and operational insights platform, designed to centralise telemetry from your store and supporting modules for faster issue detection and response. | [Visit MagePulse](https://magepulse.com) |
+| <img src="../images/logo-dnspulse.svg" alt="DNSPulse" height="36" /><br/>DNSPulse | DNS monitoring service for tracking uptime, DNS health, and domain resolution changes so teams can spot DNS-related outages early. | [Visit DNSPulse](https://dnspulse.magepulse.com) |
+| <img src="../images/logo-mailcheck.svg" alt="MailCheck" height="36" /><br/>MailCheck | Email authentication and deliverability checks to help validate domain mail setup and reduce risk around SPF, DKIM, and DMARC misconfiguration. | [Visit MailCheck](https://mailcheck.magepulse.com) |
 
 _Module versions/install counts are based on Packagist package pages. Extension version/user count is based on Chrome-Stats (Chrome Web Store source), captured 13 May 2026._
