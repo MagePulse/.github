@@ -1,5 +1,5 @@
 <p align="center">
-	<img src="../images/logo.svg" alt="MagePulse" width="320" />
+	<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MagePulse/.github/main/images/logo-on-dark.svg" /><img src="https://raw.githubusercontent.com/MagePulse/.github/main/images/logo.svg" alt="MagePulse" width="320" /></picture>
 </p>
 
 # MagePulse
@@ -28,7 +28,7 @@ The modules below are currently published via Packagist.
 
 | Service | Overview | Link |
 |---|---|---|
-| <img src="../images/logo.svg" alt="MagePulse" height="36" /><br/>MagePulse | Magento 2 monitoring and operational insights platform, designed to centralise telemetry from your store and supporting modules for faster issue detection and response. | [Visit MagePulse](https://magepulse.com) |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MagePulse/.github/main/images/logo-small-on-dark.svg" /><img src="https://raw.githubusercontent.com/MagePulse/.github/main/images/logo-small.svg" alt="MagePulse" height="36" /></picture><br/>MagePulse | Magento 2 monitoring and operational insights platform, designed to centralise telemetry from your store and supporting modules for faster issue detection and response. | [Visit MagePulse](https://magepulse.com) |
 | <img src="../images/logo-dnspulse.svg" alt="DNSPulse" height="36" /><br/>DNSPulse | DNS monitoring service for tracking uptime, DNS health, and domain resolution changes so teams can spot DNS-related outages early. | [Visit DNSPulse](https://dnspulse.magepulse.com) |
 | <img src="../images/logo-mailcheck.svg" alt="MailCheck" height="36" /><br/>MailCheck | Email authentication and deliverability checks to help validate domain mail setup and reduce risk around SPF, DKIM, and DMARC misconfiguration. | [Visit MailCheck](https://mailcheck.magepulse.com) |
 
